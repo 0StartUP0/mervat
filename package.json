@@ -1,13 +1,10 @@
 {
   "name": "my-app",
   "version": "0.1.0",
-  "homepage": "https://JooE-74.github.io/Protfolio.JooE",
 
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist",
     "build": "next build && next export",
     "start": "next start",
     "lint": "next lint"
