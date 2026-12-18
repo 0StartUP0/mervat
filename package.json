@@ -1,26 +1,47 @@
 {
   "name": "my-app",
   "version": "0.1.0",
-
   "private": true,
+  "description": "portfloio",
+  "keywords": [
+    "mervat"
+  ],
+  "homepage": "https://github.com/JooE-74/Protfolio_JooE#readme",
+  "bugs": {
+    "url": "https://github.com/JooE-74/Protfolio_JooE/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JooE-74/Protfolio_JooE.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
   "scripts": {
     "dev": "next dev",
-    "build": "next build && next export",
+    "export": "export",
+    "build": "next build",
     "start": "next start",
     "lint": "next lint"
   },
   "dependencies": {
+    "bootstrap": "^5.3.5",
+    "docker": "^1.0.0",
+    "eslint-plugin-next": "^0.0.0",
+    "http": "^0.0.1-security",
     "motion": "^12.1.0",
-    "next": "15.1.6",
+    "next": "^15.2.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3",
-    "eslint": "^9",
-    "eslint-config-next": "15.1.6",
+    "@eslint/eslintrc": "^3.3.1",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9.24.0",
+    "eslint-config-next": "^15.1.6",
     "gh-pages": "^6.3.0",
-    "postcss": "^8",
-    "tailwindcss": "^3.4.1"
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17"
   }
 }

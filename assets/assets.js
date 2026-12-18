@@ -1,4 +1,4 @@
-import user_image from './user_image.jpg';
+import user_image from './one.jpeg';
 import code_icon from './code-icon.png';
 import code_icon_dark from './code-icon-dark.png';
 import edu_icon from './edu-icon.png';
@@ -14,7 +14,7 @@ import logo from './logo.png';
 import logo_dark from './logo_dark.png';
 import mail_icon from './mail_icon.png';
 import mail_icon_dark from './mail_icon_dark.png';
-import profile_img from './profile-img.png';
+import profile_img from './about.jpeg';
 import download_icon from './download-icon.png';
 import hand_icon from './hand-icon.png';
 import header_bg_color from './header-bg-color.png';
@@ -26,12 +26,13 @@ import menu_black from './menu-black.png';
 import menu_white from './menu-white.png';
 import close_black from './close-black.png';
 import close_white from './close-white.png';
-import web_icon from './web-icon.png';
-import mobile_icon from './mobile-icon.png';
+import web_icon from './one.jpeg';
+import mobile_icon from './two.jpeg';
 import ui_icon from './ui-icon.png';
 import graphics_icon from './graphics-icon.png';
 import right_arrow from './right-arrow.png';
 import send_icon from './send-icon.png';
+import it_icon from './it-icon.png';
 import right_arrow_bold from './right-arrow-bold.png';
 import right_arrow_bold_dark from './right-arrow-bold-dark.png';
 export const assets = {
@@ -70,36 +71,41 @@ export const assets = {
     right_arrow,
     send_icon,
     right_arrow_bold,
-    right_arrow_bold_dark
+    right_arrow_bold_dark,
+    it_icon
 };
 
 export const workData = [
     {
-        title: 'Cars Rental ',
-        description: 'Web Design',
-        bgImage: '/work-1.png',
+        title: 'PHOTO 1',
+        url: 'https://www.youtube.com/watch?v=CCRxEbi75iE&list=RDCCRxEbi75iE&start_radio=1',
+        description: 'YOU',
+        bgImage: '/about.jpeg',
     },
     {
-        title: 'Restaurant App',
-        description: 'Web Design',
-        bgImage: '/work-2.png',
+        title: 'PHOTO 2',
+        url: '',
+        description: 'YOU & ME',
+        bgImage: '/one.jpeg',
     },
     {
-        title: 'Book Mark',
-        description: 'Web Design',
-        bgImage: '/work-3.png',
+        title: 'PHOTO 3',
+        url: 'https://www.youtube.com/watch?v=ZUgG4fxlwS4&list=RDZUgG4fxlwS4&start_radio=1',
+        description: 'YOU &ME',
+        bgImage: '/two.jpeg',
     },
     {
-        title: 'login system',
-        description: 'Web Design',
-        bgImage: '/work-4.png',
+        title: 'PHOTO 4',
+        url: 'https://www.youtube.com/watch?v=LempTf1dK5s&list=RDLempTf1dK5s&start_radio=1',
+        description: 'YOU & ME',
+        bgImage: '/three.jpeg',
     },
 ]
 
 export const serviceData = [
     { icon: assets.web_icon, title: 'Web developer', description: 'Web development is the process of building, programming...', link: '' },
     { icon: assets.mobile_icon, title: 'Mobile app', description: 'Mobile app development involves creating software for mobile devices...', link: '' },
-    { icon: assets.graphics_icon, title: 'Graphics design', description: 'Creative design solutions to enhance visual communication...', link: '' },
+    { icon: assets.it_icon, title: 'IT Technical Support', description: 'Reliable and efficient solutions to troubleshoot, maintain, and optimize IT systems, ensuring smooth and secure operations....', link: '' },
 ]
 
 export const infoList = [

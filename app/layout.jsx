@@ -1,5 +1,4 @@
-import { Outfit as OutfitFont, Ovo as OvoFont } from "next/font/google";
-import "./globals.css";
+import { Outfit as OutfitFont, Ovo as OvoFont } from "next/font/google";import "./globals.css";
 
 const Outfit = OutfitFont ({
   subsets: ["latin"], weight: ["400" , "500", "600", "700"]

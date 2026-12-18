@@ -1,12 +1,10 @@
 'use client'
 import { useEffect, useState } from "react";
 import About from "./components/About";
-import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
 import Navbar from "./components/Navbar";
-import Projects from "./components/Projects";
-import Service from "./components/Service";
+import Memories from "./components/Memories";
 
 export default function Home() {
 
@@ -37,9 +35,7 @@ useEffect(()=>{
     <Navbar isDarkMode={isDarkMode}  setIsDarkMode={setIsDarkMode}/>
     <Header isDarkMode={isDarkMode}/>
     <About isDarkMode={isDarkMode}/>
-    <Service isDarkMode={isDarkMode}/>
-    <Projects isDarkMode={isDarkMode}/>
-    <Contact isDarkMode={isDarkMode}/>
+    <Memories isDarkMode={isDarkMode}/>
     <Footer isDarkMode={isDarkMode}/>
 
     </>

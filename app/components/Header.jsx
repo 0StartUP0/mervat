@@ -12,7 +12,7 @@ const Header = () => {
       transition={{duration: 0.8, type: 'spring', stiffness: 100}}
     >
 
-        <Image src={assets.profile_img} alt='' className='rounded-full w-32 ' />
+        <Image src={assets.user_image} alt='' className='rounded-full w-32 ' />
       
     </motion.div>
     <motion.h3 
@@ -21,8 +21,8 @@ const Header = () => {
     whileInView={{y: 0, opacity: 1}}
     transition={{duration: 0.6, delay: 0.3}}
     
-    className='flex items-end gap-2 text-xl md:text-2xl mb-3 font-Ovo'
-    >Hi! I'm Youssef Mustafa<Image src={assets.hand_icon} alt='' className=' w-6' /></motion.h3>
+    className='flex items-end gap-2 text-xl md:text-2xl mb-3 font-Ovo dark:text-blue-200'
+    >Hi! MARVOTA<Image src={assets.hand_icon} alt='' className=' w-6' /></motion.h3>
     <motion.h1 
     
     initial={{y : -30, opacity: 0}}
@@ -30,7 +30,7 @@ const Header = () => {
      transition={{duration: 0.8, delay: 0.5}}
 
     className='text-3xl sm:text-6xl lg:text-[66px] font-ovo'
-    >FrontEnd web Developer Based In Egypt.</motion.h1>
+    >I LOVE YOU MARVOTA.</motion.h1>
     <motion.p 
     
     initial={{ opacity: 0}}
@@ -38,29 +38,10 @@ const Header = () => {
     transition={{duration: 0.6, delay: 0.7}}
     
     
-    className='max-w-3xl mx-auto font-Ovo '>
-        I'm a FrontEnd web Developer from Egypt.I have rich experience in web site design and building.
+    className='max-w-3xl mx-auto font-Outfit dark:text-blue-200 '>
+        I WISH TO BE WITH YOU AT ALL TIMES, I LOVE YOU MARVOTA.
     </motion.p>
-    <div className='flex flex-col sm:flex-row items-center gap-4 mt-4'>
-        <motion.a 
-        
-        initial={{y : 30, opacity: 0}}
-        whileInView={{y: 0, opacity: 1}}
-        transition={{duration: 0.6, delay: 1}}
-        
-        href="#contact" className='px-10 py-3 border border-white rounded-full bg-black text-white flex items-center gap-2 dark:bg-transparent
-        
-        
-        '>Contact Me <Image src={assets.right_arrow_white} alt='' className='w-3' /></motion.a>
-
-        <motion.a 
-        
-        initial={{y : 30, opacity: 0}}
-        whileInView={{y: 0, opacity: 1}}
-        transition={{duration: 0.6, delay: 1.2}}
-        
-        href="/JooE CV.pdf" download className='px-10 py-3 border rounded-full border-gray-500 flex items-center gap-2 bg-white dark:text-black '>My Cv <Image src={assets.download_icon} alt='' className='w-3' /></motion.a>
-    </div>
+    
     </div>
   )
 }

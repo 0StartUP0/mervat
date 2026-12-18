@@ -9,6 +9,12 @@ const compat = new FlatCompat({
   baseDirectory: __dirname,
 });
 
-const eslintConfig = [...compat.extends("next/core-web-vitals")];
+const eslintConfig = [
+  // استخدم الإعدادات المناسبة لـ Next.js
+  ...compat.extends("next/core-web-vitals"),
+  {
+    // يمكنك إضافة إعدادات إضافية هنا إذا لزم الأمر
+  },
+];
 
 export default eslintConfig;
