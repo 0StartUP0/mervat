@@ -6,13 +6,13 @@
   "keywords": [
     "mervat"
   ],
-  "homepage": "https://github.com/JooE-74/Protfolio_JooE#readme",
+  "homepage": "https://github.com/0StartUP0/mervat.git",
   "bugs": {
-    "url": "https://github.com/JooE-74/Protfolio_JooE/issues"
+    "url": "https://github.com/0StartUP0/mervat.git"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/JooE-74/Protfolio_JooE.git"
+    "url": "git+https://github.com/0StartUP0/mervat.git"
   },
   "license": "ISC",
   "author": "",
@@ -31,7 +31,7 @@
     "eslint-plugin-next": "^0.0.0",
     "http": "^0.0.1-security",
     "motion": "^12.1.0",
-    "next": "^15.2.4",
+    "next": "^15.2.9",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
